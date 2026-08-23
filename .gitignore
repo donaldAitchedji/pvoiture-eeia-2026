@@ -1,0 +1,26 @@
+# Environnement virtuel
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Modèles (trop lourds pour git)
+models/yolo/*.pt
+models/rl/*.pt
+
+# Cartes générées
+data/maps/*.json
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+
+#pat
+pat/
+
+#claude
+.claude/
